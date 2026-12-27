@@ -53,13 +53,13 @@ God is one God existing eternally in three distinct persons: the Father, the Son
 
 ---
 
-## 4. Creation and God's Design for Humanity
+**4. Creation and God's Design for Humanity**
 
 Under development.
 
 ---
 
-## 5. Sin, Rebellion and Separation from God
+**5. Sin, Rebellion and Separation from God**
 
 Under development.
 
