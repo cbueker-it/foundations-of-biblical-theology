@@ -18,6 +18,7 @@ The Holy Bible serves as the supreme authority and governing foundation for the 
 3. [The Father, Son and Holy Spirit](#3-the-father-son-and-holy-spirit)
 4. [Creation and God's Design for Humanity](#4-creation-and-gods-design-for-humanity)
 5. [Sin, Rebellion and Separation from God](#5-sin-rebellion-and-separation-from-god)
+6. [Jesus Christ as the Eternal Logos](#6-jesus-christ-as-the-eternal-logos)
 
 ---
 
@@ -55,13 +56,36 @@ God is one God existing eternally in three distinct persons: the Father, the Son
 
 **4. Creation and God's Design for Humanity**
 
-Under development.
+God created the heavens, the earth, and all living things in six days and rested on the seventh. God created Adam and Eve in His image and established a design for humanity. This design includes marriage between a man and a woman, responsible stewardship of creation, and living in fellowship with God. God's instructions provide the foundation for righteous living and moral order. When human beings knowingly depart from God's instructions, they engage in sin and disrupt their relationship with Him.
+
+- Genesis 1:26–28
+- Genesis 2:1–3
+- Genesis 2:18–24
+- Matthew 19:4–6
 
 ---
 
 **5. Sin, Rebellion and Separation from God**
 
-Under development.
+Sin is rebellion against God and a departure from His design and instructions for humanity. Sin includes elevating anything above God, rejecting His authority, denying His existence, mocking Him, and engaging in conduct that contradicts His commandments. Sin produces spiritual separation from God and contributes to suffering, corruption, and death. God is not the author of moral evil. Evil reflects a departure from the goodness and righteousness of God. Humanity's separation from God demonstrates the need for repentance, forgiveness, and reconciliation through Jesus Christ.
+
+- Exodus 20:3–5
+- Isaiah 59:2
+- Romans 1:21–25
+- Romans 6:23
+- James 1:13–15
+
+---
+
+**6. Jesus Christ as the Eternal Logos**
+
+Jesus Christ is the eternal Word of God, also referred to as the Logos. He existed before the creation of the universe and was not Himself a created being. All things were created through Him and for Him, and through Him all things hold together. Jesus Christ is the beginning and the end, the Alpha and the Omega. Through His incarnation, crucifixion, and resurrection, Jesus Christ provides the means through which human beings can be reconciled to God. He is the mediator between God and humanity and the only way to the Father.
+
+- John 1:1–14
+- Colossians 1:15–17
+- John 14:6
+- 1 Timothy 2:5
+- Revelation 22:13
 
 ---
 
