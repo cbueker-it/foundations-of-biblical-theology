@@ -1,9 +1,9 @@
-Foundations of Biblical Theology
+**Foundations of Biblical Theology**
 
 An ongoing documentation of my understanding of biblical theology, Christian doctrine, and the practical application of Scripture.
 
-**Author:** Christopher Bueker  
-**Status:** Version 0.1 — Under Active Development
+Author: Christopher Bueker  
+Status: Version 0.1 — Under Active Development
 
 **Purpose**
 
@@ -31,7 +31,7 @@ The Bible is the highest authority in matters of faith, morality, and Christian 
 
 ---
 
-## 2. Nature and Character of God
+**2. Nature and Character of God**
 
 God is eternal, just, loving, merciful, holy, and faithful. He is the Creator of the universe and the source of all life. God demonstrated His love for humanity through Jesus Christ, who humbled Himself and died on the cross for our sins. God's character provides the foundation for our understanding of righteousness, justice, mercy, forgiveness, and love.
 
@@ -42,11 +42,9 @@ God is eternal, just, loving, merciful, holy, and faithful. He is the Creator of
 
 ---
 
-## 3. The Father, Son and Holy Spirit
+**3. The Father, Son and Holy Spirit**
 
 God is one God existing eternally in three distinct persons: the Father, the Son, and the Holy Spirit. Jesus Christ is the eternal Son of God who became flesh and dwelt among humanity. The Holy Spirit is not an impersonal force but a divine person who teaches, guides, and dwells within believers. God is omnipresent, and His presence is not confined to a physical location.
-
-**Biblical Foundation**
 
 - Matthew 28:19
 - John 1:1–14
