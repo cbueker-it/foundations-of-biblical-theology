@@ -19,6 +19,17 @@ The Holy Bible serves as the supreme authority and governing foundation for the 
 4. [Creation and God's Design for Humanity](#4-creation-and-gods-design-for-humanity)
 5. [Sin, Rebellion and Separation from God](#5-sin-rebellion-and-separation-from-god)
 6. [Jesus Christ as the Eternal Logos](#6-jesus-christ-as-the-eternal-logos)
+7. [The Crucifixion and Atonement](#7-the-crucifixion-and-atonement)
+8. [The Resurrection of Jesus Christ](#8-the-resurrection-of-jesus-christ)
+9. [Repentance, Grace, Faith and Salvation](#9-repentance-grace-faith-and-salvation)
+10. [The Presence and Work of the Holy Spirit](#10-the-presence-and-work-of-the-holy-spirit)
+11. [Sanctification and Spiritual Transformation](#11-sanctification-and-spiritual-transformation)
+12. [Biblical Obedience](#12-biblical-obedience)
+13. [Freedom in Jesus Christ](#13-freedom-in-jesus-christ)
+14. [Spiritual Discernment and Spiritual Warfare](#14-spiritual-discernment-and-spiritual-warfare)
+15. [The Great Commission](#15-the-great-commission)
+16. [Biblical Prophecy and Eschatology](#16-biblical-prophecy-and-eschatology)
+17. [Eternal Life and the Kingdom of God](#17-eternal-life-and-the-kingdom-of-god)
 
 ---
 
@@ -98,6 +109,51 @@ Jesus Christ is the eternal Word of God, also referred to as the Logos. He exist
 - John 14:6
 - 1 Timothy 2:5
 - Revelation 22:13
+
+---
+
+<a name="7-the-crucifixion-and-atonement"></a>
+
+**7. The Crucifixion and Atonement**
+
+Jesus Christ was falsely accused, unjustly condemned, and crucified despite His innocence. Pontius Pilate recognized that Jesus was innocent but ultimately yielded to public pressure rather than doing what was right. Jesus Christ was the perfect, sinless Lamb of God who willingly sacrificed Himself and shed His blood for humanity. Through His sacrifice, He became a ransom for many and triumphed over the powers of darkness. Because Jesus Christ was without sin, He was worthy to serve as the sacrificial substitute for our sins. He took our place and bore the consequences of our sins, providing the means through which we can receive forgiveness and be reconciled to God.
+
+- Isaiah 53:4–6
+- John 19:4–16
+- Mark 10:45
+- 1 Peter 1:18–19
+- 1 Peter 2:24
+- Colossians 2:13–15
+
+---
+
+<a name="8-the-resurrection-of-jesus-christ"></a>
+
+**8. The Resurrection of Jesus Christ**
+
+Jesus Christ rose from the grave on the third day following His crucifixion. The empty tomb and the eyewitness accounts documented in Scripture testify to His bodily resurrection. Following His resurrection, Jesus appeared to His disciples and numerous other witnesses, including more than 500 people at one time, as documented by the apostle Paul. The resurrection demonstrates that Jesus Christ conquered death and that His divine power is not limited by the physical constraints of humanity. Jesus Christ is God incarnate, and His resurrection establishes the foundation of our hope for eternal life through Him.
+
+- Matthew 28:1–10
+- Luke 24:36–43
+- 1 Corinthians 15:3–8
+- 1 Corinthians 15:20–22
+- Revelation 1:17–18
+
+---
+
+<a name="9-repentance-grace-faith-and-salvation"></a>
+
+**9. Repentance, Grace, Faith and Salvation**
+
+Repentance involves acknowledging our sinful nature, recognizing our need for a Redeemer, and turning away from sin and toward God. Human beings cannot save themselves through their own abilities, accomplishments, or good deeds. Salvation is available only through Jesus Christ. Despite our sinful nature and the fact that we do not deserve salvation, God freely offers it to us through His grace. God demonstrated His love for humanity by giving His only Son so that those who believe in Him may receive eternal life. Through faith in Jesus Christ, trusting in who He is and what He accomplished through His death and resurrection, we pass from death to life. Genuine faith in Jesus Christ produces spiritual transformation, something I have experienced personally. Salvation is deliverance from the condemnation of sin, death, and final judgment, including the lake of fire. Through Jesus Christ, we receive the promise of eternal life in the presence of God.
+
+- Romans 3:23–24
+- Acts 3:19
+- John 3:16–18
+- John 5:24
+- Ephesians 2:8–10
+- 2 Corinthians 5:17
+- Revelation 20:14–15
 
 ---
 
