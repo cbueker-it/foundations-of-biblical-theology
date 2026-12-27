@@ -22,6 +22,8 @@ The Holy Bible serves as the supreme authority and governing foundation for the 
 
 ---
 
+<a name="1-authority-and-reliability-of-scripture"></a>
+
 **1. Authority and Reliability of Scripture**
 
 The Bible is the highest authority in matters of faith, morality, and Christian living. Scripture communicates objective truth, and statements that contradict biblical truth are false, regardless of whether they originate from professional associations, academic institutions, governments, or other societal authorities. The Bible provides the foundation for a correct worldview and enables believers to develop spiritual discernment, distinguish truth from falsehood, and evaluate moral matters according to God's instructions rather than the changing standards of society.
@@ -31,6 +33,8 @@ The Bible is the highest authority in matters of faith, morality, and Christian 
 - Psalm 119:160
 
 ---
+
+<a name="2-nature-and-character-of-god"></a>
 
 **2. Nature and Character of God**
 
@@ -43,6 +47,8 @@ God is eternal, just, loving, merciful, holy, and faithful. He is the Creator of
 
 ---
 
+<a name="3-the-father-son-and-holy-spirit"></a>
+
 **3. The Father, Son and Holy Spirit**
 
 God is one God existing eternally in three distinct persons: the Father, the Son, and the Holy Spirit. Jesus Christ is the eternal Son of God who became flesh and lived among human beings. During His earthly life, He experienced suffering, physical pain, emotional distress, and temptation, yet He never sinned. Jesus Christ lived a perfect, sinless life in complete obedience to the Father. He is fully God and fully human. The Holy Spirit is not an impersonal force but a divine person who teaches, guides, and dwells within believers. God is omnipresent, and His presence is not confined to a physical location.
@@ -53,6 +59,8 @@ God is one God existing eternally in three distinct persons: the Father, the Son
 - Psalm 139:7–10
 
 ---
+
+<a name="4-creation-and-gods-design-for-humanity"></a>
 
 **4. Creation and God's Design for Humanity**
 
@@ -65,6 +73,8 @@ God created the heavens, the earth, and all living things in six days and rested
 
 ---
 
+<a name="5-sin-rebellion-and-separation-from-god"></a>
+
 **5. Sin, Rebellion and Separation from God**
 
 Sin is rebellion against God and a departure from His design and instructions for humanity. Sin includes elevating anything above God, rejecting His authority, denying His existence, mocking Him, and engaging in conduct that contradicts His commandments. Sin produces spiritual separation from God and contributes to suffering, corruption, and death. God is not the author of moral evil. Evil reflects a departure from the goodness and righteousness of God. Humanity's separation from God demonstrates the need for repentance, forgiveness, and reconciliation through Jesus Christ.
@@ -76,6 +86,8 @@ Sin is rebellion against God and a departure from His design and instructions fo
 - James 1:13–15
 
 ---
+
+<a name="6-jesus-christ-as-the-eternal-logos"></a>
 
 **6. Jesus Christ as the Eternal Logos**
 
@@ -93,6 +105,5 @@ All the glory to God.
 
 Navigation
 
-[`Back to GitHub Profile`](https://www.github.com/cbueker-it)
-
+[`Back to GitHub Profile`](https://github.com/cbueker-it)
 
