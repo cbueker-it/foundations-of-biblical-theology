@@ -9,7 +9,7 @@ Status: Version 0.1 — Under Active Development
 
 The purpose of this repository is to document my understanding of biblical theology, Christian doctrine, and the practical application of Scripture. This repository reflects my ongoing biblical study, personal reflections, and development as a follower of Jesus Christ.
 
-Scripture serves as the governing authority for the theological assertions presented throughout this repository.
+The Holy Bible serves as the supreme authority and governing foundation for the theological assertions, doctrinal positions, and biblical interpretations that I present throughout this repository.
 
 **Table of Contents**
 
@@ -23,7 +23,7 @@ Scripture serves as the governing authority for the theological assertions prese
 
 **1. Authority and Reliability of Scripture**
 
-The Bible is the highest authority in matters of faith, morality, and Christian living. Scripture communicates objective truth, and teachings that contradict biblical truth are false, regardless of whether they originate from professional associations, academic institutions, governments, or other societal authorities. The Bible provides the foundation for a correct worldview and enables believers to develop spiritual discernment, distinguish truth from falsehood, and evaluate moral matters according to God's instructions rather than the changing standards of society.
+The Bible is the highest authority in matters of faith, morality, and Christian living. Scripture communicates objective truth, and statements that contradict biblical truth are false, regardless of whether they originate from professional associations, academic institutions, governments, or other societal authorities. The Bible provides the foundation for a correct worldview and enables believers to develop spiritual discernment, distinguish truth from falsehood, and evaluate moral matters according to God's instructions rather than the changing standards of society.
 
 - 2 Timothy 3:16–17
 - John 17:17
@@ -44,7 +44,7 @@ God is eternal, just, loving, merciful, holy, and faithful. He is the Creator of
 
 **3. The Father, Son and Holy Spirit**
 
-God is one God existing eternally in three distinct persons: the Father, the Son, and the Holy Spirit. Jesus Christ is the eternal Son of God who became flesh and dwelt among humanity. The Holy Spirit is not an impersonal force but a divine person who teaches, guides, and dwells within believers. God is omnipresent, and His presence is not confined to a physical location.
+God is one God existing eternally in three distinct persons: the Father, the Son, and the Holy Spirit. Jesus Christ is the eternal Son of God who became flesh and lived among human beings. During His earthly life, He experienced suffering, physical pain, emotional distress, and temptation, yet He never sinned. Jesus Christ lived a perfect, sinless life in complete obedience to the Father. He is fully God and fully human. The Holy Spirit is not an impersonal force but a divine person who teaches, guides, and dwells within believers. God is omnipresent, and His presence is not confined to a physical location.
 
 - Matthew 28:19
 - John 1:1–14
@@ -65,11 +65,10 @@ Under development.
 
 ---
 
-## Ongoing Development
+All the glory to God.
 
-This repository will continue to expand through biblical study, personal reflection, and the practical application of Scripture.
+Navigation
 
-I welcome constructive, Scripture-based feedback.
+[`Back to GitHub Profile`](https://www.github.com/cbueker-it)
 
-**All the glory to God.**
 
