@@ -11,6 +11,10 @@ The purpose of this repository is to document my understanding of biblical theol
 
 The Holy Bible serves as the supreme authority and governing foundation for the theological assertions, doctrinal positions, and biblical interpretations that I present throughout this repository.
 
+**Authorship and Methodology**
+
+The theological content of this repository originates from my personal biblical study, theological understanding, and experiences as a follower of Jesus Christ. This repository is a living document that will continue to develop as I deepen my understanding of Scripture. Where appropriate, I include personal reflections to distinguish my lived experiences from the theological assertions presented throughout this repository.
+
 **Table of Contents**
 
 1. [Authority and Reliability of Scripture](#1-authority-and-reliability-of-scripture)
@@ -116,10 +120,10 @@ Jesus Christ is the eternal Word of God, also referred to as the Logos. He exist
 
 **7. The Crucifixion and Atonement**
 
-Jesus Christ was falsely accused, unjustly condemned, and crucified despite His innocence. Pontius Pilate recognized that Jesus was innocent but ultimately yielded to public pressure rather than doing what was right. Jesus Christ was the perfect, sinless Lamb of God who willingly sacrificed Himself and shed His blood for humanity. Through His sacrifice, He became a ransom for the people and triumphed over the powers of evils. Because Jesus Christ was spotless (without sin), He was worthy to serve as the sacrificial substitute for our sins. He took our place and took the consequences of our sins, providing the means through which we can receive forgiveness and be reconciled to God.
+Jesus Christ was falsely accused, unjustly condemned, and crucified despite His innocence. Pontius Pilate recognized that Jesus was innocent but ultimately yielded to public pressure rather than doing what was right. Jesus Christ was the perfect, sinless Lamb of God who willingly sacrificed Himself and shed His blood for humanity. Through His sacrifice, He became a ransom for the people and triumphed over the powers of evil. Because Jesus Christ was spotless (without sin), He was worthy to serve as the sacrificial substitute for our sins. He took our place and took the consequences of our sins, providing the means through which we can receive forgiveness and be reconciled to God.
 
 - Isaiah 53:4–6
-- John 19:4–16e
+- John 19:4–16
 - Mark 10:45
 - 1 Peter 1:18–19
 - 1 Peter 2:24
@@ -145,7 +149,9 @@ Jesus Christ rose from the grave on the third day following His crucifixion. The
 
 **9. Repentance, Grace, Faith and Salvation**
 
-Repentance involves acknowledging our sinful nature, recognizing our need for a Redeemer, and turning away from sin and toward God. Human beings cannot save themselves through their own abilities, accomplishments, or good deeds. Salvation is available only through Jesus Christ. Despite our sinful nature and the fact that we do not deserve salvation, God freely offers it to us through His grace. God demonstrated His love for humanity by giving His only Son so that those who believe in Him may receive eternal life. Through faith in Jesus Christ, trusting in who He is and what He accomplished through His death and resurrection, we pass from death to life. Genuine faith in Jesus Christ produces spiritual transformation, something I have experienced personally. Salvation is deliverance from the condemnation of sin, death, and final judgment, which includes the lake of fire. Through Jesus Christ, we receive the promise of eternal life in the presence of God.
+Repentance involves acknowledging our sinful nature, recognizing our need for a Redeemer, and turning away from sin and toward God. Human beings cannot save themselves through their own abilities, accomplishments, or good deeds. Salvation is available only through Jesus Christ. Despite our sinful nature and the fact that we do not deserve salvation, God freely offers it to us through His grace. God demonstrated His love for humanity by giving His only Son so that those who believe in Him may receive eternal life. Through faith in Jesus Christ, trusting in who He is and what He accomplished through His death and resurrection, we pass from death to life. Genuine faith in Jesus Christ produces spiritual transformation. Salvation is deliverance from the condemnation of sin, death, and final judgment, which includes the lake of fire. Through Jesus Christ, we receive the promise of eternal life in the presence of God.
+
+> Personal Reflection: The spiritual and personal transformation that comes through accepting Jesus Christ and surrendering one's life to Him is something I have experienced personally. I was saved in 2022, and since then, many major aspects of my life have changed for the better. The peace and joy I experience today are unlike anything I had experienced before. As I have developed my understanding of Scripture and surrendered my life to the Lord, my worldview, priorities, and conduct have changed significantly. Through the ongoing process of sanctification, my mind is being renewed in accordance with God's Word. I am very grateful that Jesus Christ has transformed my life.
 
 - Romans 3:23–24
 - Acts 3:19
