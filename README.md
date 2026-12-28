@@ -151,8 +151,6 @@ Jesus Christ rose from the grave on the third day following His crucifixion. The
 
 Repentance involves acknowledging our sinful nature, recognizing our need for a Redeemer, and turning away from sin and toward God. Human beings cannot save themselves through their own abilities, accomplishments, or good deeds. Salvation is available only through Jesus Christ. Despite our sinful nature and the fact that we do not deserve salvation, God freely offers it to us through His grace. God demonstrated His love for humanity by giving His only Son so that those who believe in Him may receive eternal life. Through faith in Jesus Christ, trusting in who He is and what He accomplished through His death and resurrection, we pass from death to life. Genuine faith in Jesus Christ produces spiritual transformation. Salvation is deliverance from the condemnation of sin, death, and final judgment, which includes the lake of fire. Through Jesus Christ, we receive the promise of eternal life in the presence of God.
 
-> Personal Reflection: The spiritual and personal transformation that comes through accepting Jesus Christ and surrendering one's life to Him is something I have experienced personally. I was saved in 2022, and since then, major aspects of my life have changed for the better. The peace and joy I experience today are unlike anything I had experienced before. As I have developed my understanding of Scripture and surrendered my life to the Lord, my worldview, priorities, and conduct have changed significantly. Through the ongoing process of sanctification, my mind is being renewed in accordance with God's Word. I am very grateful that Jesus Christ has transformed my life.
-
 - Romans 3:23–24
 - Acts 3:19
 - John 3:16–18
@@ -160,6 +158,62 @@ Repentance involves acknowledging our sinful nature, recognizing our need for a 
 - Ephesians 2:8–10
 - 2 Corinthians 5:17
 - Revelation 20:14–15
+
+---
+
+<a name="10-the-presence-and-work-of-the-holy-spirit"></a>
+
+**10. The Presence and Work of the Holy Spirit**
+
+The Holy Spirit is a divine person of the triune God whose presence is not confined to a physical location. Jesus Christ promised His disciples that they would receive the Holy Spirit, instructing them to wait in Jerusalem until they received power from above. At Pentecost, the Holy Spirit came upon the disciples, empowering and emboldening them to communicate biblical truth and carry out Kingdom-building work. The Holy Spirit strengthens believers in their efforts to resist sin, recognize deception, withstand spiritual opposition, and speak the truth even when doing so is challenging. Through the power of the Holy Spirit, believers are not limited to their own strength, abilities, or understanding. God works through His followers to accomplish His purposes and advance His Kingdom.
+
+- John 14:16–17, 26
+- Acts 1:4–8
+- Acts 2:1–4
+- Acts 4:29–31
+
+---
+
+<a name="11-sanctification-and-spiritual-transformation"></a>
+
+**11. Sanctification and Spiritual Transformation**
+
+Sanctification is the ongoing process of spiritual purification and transformation through which believers become increasingly aligned with God's will. As individuals surrender their lives to Jesus Christ, develop their understanding of Scripture, and yield to the Holy Spirit, their minds are renewed. Beliefs, attitudes, behaviors, and worldly perspectives that contradict biblical truth can be recognized for what they are and relinquished. Spiritual transformation occurs from the inside out, influencing an individual's worldview, priorities, desires, and conduct. Through Jesus Christ, believers become new creations. God is in the business of transformation, renewing the hearts and minds of those who surrender their lives to Him.
+
+> Personal Reflection: The spiritual and personal transformation that comes through accepting Jesus Christ and surrendering one's life to Him is something I have experienced personally. I was saved in 2022, and since then, major aspects of my life have changed for the better. The peace and joy I experience today are unlike anything I had experienced before. As I have developed my understanding of Scripture and surrendered my life to the Lord, my worldview, priorities, and conduct have changed significantly. Through the ongoing process of sanctification, my mind is being renewed in accordance with God's Word. I am very grateful that Jesus Christ has transformed my life.
+
+- Romans 12:2
+- 2 Corinthians 5:17
+- Ephesians 4:22–24
+- 2 Corinthians 3:18
+
+---
+
+<a name="12-biblical-obedience"></a>
+
+**12. Biblical Obedience**
+
+Biblical obedience involves developing an understanding of God's Word, retaining His instructions in our hearts, and intentionally applying those instructions throughout our lives. As believers develop biblical literacy, they become better equipped to recognize sin and conduct themselves in accordance with God's will. Obedience is an expression of our love for Jesus Christ and a demonstration of genuine faith. Living in obedience to God opens opportunities to experience spiritual blessings, develop spiritual maturity, and participate in Kingdom-building work. God calls His followers to live in the world without becoming of the world, carrying out their responsibilities and utilizing their God-given abilities for His glory. Biblical obedience does not guarantee freedom from earthly hardship, but it provides a foundation for faithful and righteous living.
+
+- Psalm 119:11
+- John 14:15
+- James 1:22–25
+- John 17:14–18
+
+---
+
+<a name="13-freedom-in-jesus-christ"></a>
+
+**13. Freedom in Jesus Christ**
+
+True spiritual freedom is found in Jesus Christ. What the world often presents as freedom can be an illusion when individuals remain enslaved to sin. Living without regard for God's instructions may create a false sense of independence, while sinful desires, behaviors, and worldly influences continue to exercise control over an individual's life. Through Jesus Christ, believers are liberated from the dominion of sin and empowered to live in accordance with God's will. This freedom is not permission to engage in sinful conduct but freedom from being enslaved to it. As believers experience freedom in Jesus Christ, they become increasingly able to love others, experience genuine peace and joy, and live in fellowship with God.
+
+> Personal Reflection: I have experienced firsthand the difference between the perceived freedom of living outside of God's instructions and the genuine spiritual freedom that comes through Jesus Christ. Freedom from the dominion of sin is one of the many aspects of being a follower of Jesus Christ that I have come to appreciate.
+
+- John 8:31–36
+- Romans 6:17–23
+- Galatians 5:1, 13
+- Galatians 5:22–23
 
 ---
 
