@@ -135,7 +135,7 @@ Jesus Christ was falsely accused, unjustly condemned, and crucified despite His 
 
 **8. The Resurrection of Jesus Christ**
 
-Jesus Christ rose from the grave on the third day following His crucifixion. The empty tomb and the eyewitness accounts documented in Scripture testify to His  resurrection from the grave. Following His resurrection, Jesus appeared to His disciples and numerous other witnesses, including more than 500 people at one time, as documented by the apostle Paul. The resurrection demonstrates that Jesus Christ conquered death and that His divine power is not limited by the physical limitations that are experienced by humanity. Jesus Christ is God incarnate, and His resurrection establishes the foundation of our hope for eternal life through Him.
+Jesus Christ rose from the grave on the third day following His crucifixion. The empty tomb and the eyewitness accounts documented in Scripture testify to His  resurrection from the grave. Following His resurrection, Jesus appeared to His disciples and numerous other witnesses, including more than 500 people at one time, as documented by the apostle Paul. The resurrection demonstrates that Jesus Christ conquered death and that His divine power is not limited by the physical limitations that are experienced by humanity. Jesus Christ is God incarnate. His resurrection establishes the foundation of our hope for eternal life through Him.
 
 - Matthew 28:1–10
 - Luke 24:36–43
@@ -149,7 +149,7 @@ Jesus Christ rose from the grave on the third day following His crucifixion. The
 
 **9. Repentance, Grace, Faith and Salvation**
 
-Repentance involves acknowledging our sinful nature, recognizing our need for a Redeemer, and turning away from sin and toward God. Human beings cannot save themselves through their own abilities, accomplishments, or good deeds. Salvation is available only through Jesus Christ. Despite our sinful nature and the fact that we do not deserve salvation, God freely offers it to us through His grace. God demonstrated His love for humanity by giving His only Son so that those who believe in Him may receive eternal life. Through faith in Jesus Christ, trusting in who He is and what He accomplished through His death and resurrection, we pass from death to life. Genuine faith in Jesus Christ produces spiritual transformation. Salvation is deliverance from the condemnation of sin, death, and final judgment, which includes the lake of fire. Through Jesus Christ, we receive the promise of eternal life in the presence of God.
+Repentance involves acknowledging our sinful nature, recognizing our need for a Redeemer, and turning away from sin and toward God. Human beings cannot save themselves through their own abilities, accomplishments, or good deeds. Salvation is available only through Jesus Christ. Despite mankind's sinful nature and the fact that no human being deserves salvation, God freely offers it to us through His grace. God demonstrated His love for humanity by giving His only Son so that those who believe in Him may receive eternal life. Through faith in Jesus Christ, trusting in who He is and what He accomplished through His death and resurrection, we pass from death to life. Genuine faith in Jesus Christ produces spiritual transformation. Salvation is deliverance from the condemnation of sin, death, and final judgment, which includes the lake of fire. Through Jesus Christ, we receive the promise of eternal life in the presence of God.
 
 - Romans 3:23–24
 - Acts 3:19
